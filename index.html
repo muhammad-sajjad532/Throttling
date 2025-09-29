@@ -1,0 +1,39 @@
+<!-- ...existing code... -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Throttling in JS — Demo</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 0; }
+    header { padding: 1rem; background:#111;color:#fff; }
+    .info { padding:1rem; display:flex; gap:1rem; align-items:center; }
+    .box { width:120px; padding:0.5rem; border-radius:6px; background:#f3f3f3; text-align:center; }
+    .content { height:2000px; padding:1rem; }
+    #dot { position:fixed; right:1rem; bottom:1rem; width:18px; height:18px; border-radius:50%; background:#e11; opacity:0.9; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Throttling in JavaScript</h1>
+    <p style="margin:0.25rem 0 0;font-size:0.9rem;color:#ddd">Demo: scroll and mousemove handlers throttled</p>
+  </header>
+
+  <div class="info">
+    <div class="box">Scroll calls: <span id="scrollCount">0</span></div>
+    <div class="box">Mouse calls: <span id="mouseCount">0</span></div>
+    <div class="box">Last event time: <span id="lastTime">—</span></div>
+  </div>
+
+  <div class="content">
+    <p>Scroll this page and move the mouse. The raw events fire very often; throttled handlers run at most once per interval.</p>
+    <p>Open DevTools console to see logs.</p>
+  </div>
+
+  <div id="dot" title="mouse position"></div>
+
+  <script src="index.js"></script>
+</body>
+</html>
+<!-- ...existing code... -->
